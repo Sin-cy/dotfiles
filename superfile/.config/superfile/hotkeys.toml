@@ -1,0 +1,73 @@
+# =================================================================================================
+# Global hotkeys (cannot conflict with other hotkeys)
+confirm = ['enter', 'right', 'l']
+quit = ['q', 'esc']
+cd_quit = ['Q', '']
+
+# movement
+list_up = ['k', '']
+list_down = ['j', '']
+page_up = ['pgup', '']
+page_down = ['pgdown', '']
+
+# file panel control
+close_file_panel = ['ctrl+w', '']
+create_new_file_panel = ['n', '']
+split_file_panel = ['N', '']
+next_file_panel = ['tab', 'L']
+previous_file_panel = ['shift+left', 'H']
+toggle_file_preview_panel = ['f', '']
+open_sort_options_menu = ['o', '']
+toggle_reverse_sort = ['R', '']
+
+# change focus
+focus_on_process_bar = ['ctrl+p', '']
+focus_on_sidebar = ['ctrl+s', '']
+focus_on_metadata = ['ctrl+d', '']
+
+# create file/directory and rename
+file_panel_item_create = ['a', '']
+file_panel_item_rename = ['r', '']
+
+# file operate
+copy_items = ['y', '']
+paste_items = ['p', '']
+cut_items = ['x', '']
+delete_items = ['d', '']
+permanently_delete_items = ['D', '']
+
+# compress and extract
+extract_file = ['ctrl+e', '']
+compress_file = ['ctrl+a', '']
+
+# editor
+open_file_with_editor = ['e', '']
+open_current_directory_with_editor = ['E', '']
+
+# other
+pinned_directory = ['P', '']
+toggle_dot_file = ['.', '']
+change_panel_mode = ['m', '']
+open_help_menu = ['?', '']
+open_command_line = [':', '']
+open_spf_prompt = ['>', '']
+open_zoxide = ['z', '']
+copy_path = ['Y', '']
+copy_present_working_directory = ['c', '']
+toggle_footer = ['ctrl+f', '']
+
+# =================================================================================================
+# Typing hotkeys (can conflict with all hotkeys)
+confirm_typing = ['enter', '']
+cancel_typing = ['ctrl+c', 'esc']
+
+# =================================================================================================
+# Normal mode hotkeys (can conflict with other modes, cannot conflict with global hotkeys)
+parent_directory = ['h', '-', '']
+search_bar = ['/', '']
+
+# =================================================================================================
+# Select mode hotkeys (can conflict with other modes, cannot conflict with global hotkeys)
+file_panel_select_mode_items_select_down = ['J', '']
+file_panel_select_mode_items_select_up = ['K', '']
+file_panel_select_all_items = ['A', '']
